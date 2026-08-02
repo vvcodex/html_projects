@@ -1,1 +1,1 @@
-# html_projects
+Live project hosted on GitHub Pages.
