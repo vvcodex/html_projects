@@ -1,1 +1,0 @@
-Live project hosted on GitHub Pages.
